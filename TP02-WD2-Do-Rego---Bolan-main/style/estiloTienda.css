@@ -1,0 +1,218 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    background-color: rgb(0, 0, 0);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+}
+
+header {
+    width: 100%;
+    background-color: rgb(140, 0, 255);
+    box-shadow: 0px 5px 25px rgba(162, 0, 255, 0.726);
+    padding-top: 1%;
+    padding-bottom: 1%;
+    display: flex;
+    align-items: center;
+    position: sticky;
+    top: 0;
+}
+
+header h2 {
+    color: rgb(255, 255, 255);
+    font-size: 2em;
+    width: 25%;
+    margin-left: 15%;
+}
+
+header nav {
+    width: 70%;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+nav ul li {
+    text-align: center;
+    padding: 1%;
+    padding-bottom: 0.5%;
+    padding-top: 0.5%;
+    list-style: none;
+    margin-right: 3%;
+    border-style: solid;
+    border-width: 1px;
+    border-radius: 5px;
+    background-color: rgb(0, 0, 0);
+}
+
+nav ul li:hover {
+    background-color: rgb(108, 9, 165);
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+}
+
+
+.landing-logo {
+    width: 90%;
+    margin-left: 5%;
+    padding-top: 3%;
+    padding-bottom: 4%;
+    text-align: center;
+}
+
+.landing-logo img{
+    width: 40%;
+}
+
+.landing-intro {
+    width: 90%;
+    text-align: center;
+}
+
+.productos {
+    width: 100%;
+    text-align: center;
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+.productos div{
+    width: 20%;
+    text-align: center;
+    margin: 2%;
+    padding: 2%;
+    border-style: solid;
+    border-width: 5px;
+    border-radius: 3%;
+    border-color: rgb(140, 0, 255);
+    background-color:black;
+}
+
+.productos div:hover{
+    background-color:rgba(140, 0, 255, 0.24);
+}
+
+.productos div img{
+    width: 75%;
+    border-style: solid;
+    border-width: 5px;
+    border-color: rgb(94, 8, 165);
+    border-radius: 3%;
+}
+
+.productos div p{
+    margin-top: 5%;
+    color: rgb(255, 255, 255);
+}
+
+
+.subscripcion {
+    width: 60%;
+    margin: 4% auto;
+    background-color: rgb(0, 0, 0);
+    border: 4px solid rgb(140, 0, 255);
+    border-radius: 10px;
+    padding: 3%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-top: 3%;
+}
+
+.subscripcion h1 {
+    margin: 0 0 4% 0;
+    width: 100%;
+    color: rgb(255, 255, 255);
+}
+
+.subscripcion div {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-bottom: 3%;
+    gap: 3%;
+}
+
+.subscripcion input{
+    width: 45%;
+    padding: 2%;
+    border-radius: 5px;
+    border: 1px solid rgb(94, 8, 165);
+    background-color: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+    float: left;
+}
+
+.subscripcion .largo {
+    width: 100%;
+}
+
+.subscripcion select{
+    width: 49%;
+    padding: 2%;
+    border-radius: 5px;
+    border: 1px solid rgb(94, 8, 165);
+    background-color: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+}
+
+
+.subscripcion img {
+    width: 30%;
+    border-radius: 3%;
+    border: 3px solid rgb(94, 8, 165);
+    margin-top: 2%;
+}
+
+.subscripcion button {
+    background-color: rgb(0, 230, 118);
+width: 50%;
+height: 10%;
+    color: rgb(0, 0, 0);
+    font-size: 1em;
+    font-weight: bold;
+    padding: 1.2% 3%;
+    margin-top: 15%;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+
+
+footer {
+    width: 100%;
+    background-color: rgb(140, 0, 255);
+    padding-top: 1%;
+    padding-bottom: 1.5%;
+    display: flex;
+    align-content: flex-end;
+}
+
+footer p {
+    color: rgb(255, 255, 255);
+    float: left;
+    font-size: 1.5em;
+    width: 45%;
+    margin-left: 5%;
+}
